@@ -1,0 +1,19 @@
+[
+    {
+        "courseName": "Calculus 2",
+        "creditCount": 6,
+        "courseStudents": [
+            1000
+        ],
+        "courseId": 1
+    },
+    {
+        "courseName": "Python",
+        "creditCount": 6,
+        "courseStudents": [
+            1000,
+            1001
+        ],
+        "courseId": 2
+    }
+]

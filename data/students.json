@@ -1,0 +1,21 @@
+[
+    {
+        "fullname": "Magnus Carlsen",
+        "email": "magnus.carlsen@example.com",
+        "password": "test123",
+        "courses": [
+            1,
+            2
+        ],
+        "studentId": 1000
+    },
+    {
+        "fullname": "Bobby Fischer",
+        "email": "bobby.fischer@example.com",
+        "password": "test123",
+        "courses": [
+            2
+        ],
+        "studentId": 1001
+    }
+]

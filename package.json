@@ -1,0 +1,13 @@
+{
+  "name": "course-enrollment-api",
+  "version": "1.0.0",
+  "description": "REST API for students and courses (Express, JSON files)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
