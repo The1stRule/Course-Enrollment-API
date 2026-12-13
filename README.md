@@ -77,3 +77,21 @@ Response `201 Created`:
 Errors use the same shape:
 
 ```json
+{ "status": "Failed", "message": "Student with this email already exists" }
+```
+
+## Project structure
+
+```
+app.js          entry point, routes and error handler
+routers/        route definitions
+controllers/    request handlers
+utils/          data access, validation, error helper
+data/           JSON storage
+```
+
+## Roadmap
+
+- Hash passwords with bcrypt
+- Move storage from JSON files to MongoDB
+- Add tests
